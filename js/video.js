@@ -18,7 +18,6 @@ window.addEventListener("DOMContentLoaded", function() {
 		volumeDisplay.textContent = Math.round(video.volume * 100) + "%";
 	}
 
-	updateVolume();
 	video.addEventListener("volumechange", updateVolume);
 
 	document.querySelector("#play").addEventListener("click", function() {
